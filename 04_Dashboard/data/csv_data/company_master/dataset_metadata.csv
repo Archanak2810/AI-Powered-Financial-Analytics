@@ -1,0 +1,2 @@
+dataset_metadata_id,dataset_name,dataset_version,dataset_description,generation_method,random_seed,created_at,approved_status
+1,Apex Financial Statement Analysis Synthetic Dataset,1.0,"Five-year synthetic financial statement and annual-report-style dataset for Apex Mobility and Engineering Ltd, covering FY2021-22 to FY2025-26. The dataset is fictional and is intended for financial statement analysis, PostgreSQL, SQL and BI dashboard practice.",Rule-based synthetic generation with deterministic seed,20261126,2026-11-26 09:42:53.009769+05:30,DRAFT

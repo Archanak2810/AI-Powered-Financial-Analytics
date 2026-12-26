@@ -1,0 +1,16 @@
+asset_class_id,class_code,class_name,asset_type
+1,PPE_LAND,Freehold Land,PPE
+2,PPE_BUILDINGS,Factory and Office Buildings,PPE
+3,PPE_PLANT_MACHINERY,Plant and Manufacturing Machinery,PPE
+4,PPE_VEHICLES,Motor Vehicles and Material Handling,PPE
+5,PPE_FURNITURE,Furniture and Fixtures,PPE
+6,PPE_COMPUTER_EQUIPMENT,Computer and IT Equipment,PPE
+7,PPE_TOOLS_MOULDS,"Tools, Dies, Moulds and Patterns",PPE
+8,INT_SOFTWARE,Computer Software,INTANGIBLE
+9,INT_PATENTS,Patents and Product Technology,INTANGIBLE
+10,INT_TECH_KNOWHOW,Technical Know-How and Product Designs,INTANGIBLE
+11,ROU_FACTORY,Right-of-Use Factory and Warehouse,ROU
+12,ROU_OFFICE_VEHICLE,Right-of-Use Office and Vehicles,ROU
+13,CWIP_CAPITAL_PROJECTS,Capital Work in Progress,CWIP
+14,INV_PROPERTY,Investment Property,INVESTMENT_PROPERTY
+15,OTHER_ASSET_CLASSES,Other Depreciable and Non-Current Assets,OTHER

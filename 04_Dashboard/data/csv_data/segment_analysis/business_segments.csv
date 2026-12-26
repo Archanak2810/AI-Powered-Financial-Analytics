@@ -1,0 +1,6 @@
+segment_id,company_id,segment_code,segment_name,segment_type,valid_from,valid_to
+1,1,SEG01,Passenger Vehicle Components,BUSINESS,2021-04-01,
+2,1,SEG02,Commercial Vehicle Systems,BUSINESS,2021-04-01,
+3,1,SEG03,Electric Mobility Solutions,BUSINESS,2021-04-01,
+4,1,SEG04,Industrial Engineering,BUSINESS,2021-04-01,
+5,1,SEG05,Aftermarket and Spare Parts,BUSINESS,2021-04-01,

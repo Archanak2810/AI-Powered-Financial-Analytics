@@ -1,0 +1,251 @@
+income_line_id,report_id,line_item_id,reported_label,amount,currency_code,presentation_unit,source_id,note_reference,comparative_year_flag,extraction_note
+751,1,1,Revenue from Operations,1000.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+752,1,2,Domestic Sales,720.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+753,1,3,Export Sales,280.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+754,1,4,Other Operating Income,15.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+755,1,5,Other Income,8.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+756,1,6,Total Income,1023.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+757,1,7,Cost of Goods Sold,640.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+758,1,8,Raw Material Consumed,448.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+759,1,9,Purchases of Stock-in-Trade,128.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+760,1,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",64.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+761,1,11,Employee Benefits Expense,90.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+762,1,12,Power and Fuel Expense,50.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+763,1,13,Other Manufacturing Expenses,40.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+764,1,14,Depreciation and Amortisation Expense,30.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+765,1,15,Other Operating Expenses,30.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+766,1,16,Total Operating Expenses,880.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+767,1,17,Gross Profit,360.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+768,1,18,EBITDA,165.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+769,1,19,EBIT,135.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+770,1,20,Finance Costs,25.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+771,1,21,Exceptional Items,5.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+772,1,22,Profit Before Tax,113.00,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+773,1,23,Tax Expense,28.25,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+774,1,24,Profit After Tax,84.75,INR,INR Crores,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+775,1,25,Earnings Per Share,1.70,INR,INR per share,3,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / STANDALONE
+776,2,1,Revenue from Operations,1270.00,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+777,2,2,Domestic Sales,914.40,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+778,2,3,Export Sales,355.60,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+779,2,4,Other Operating Income,19.05,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+780,2,5,Other Income,10.16,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+781,2,6,Total Income,1299.21,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+782,2,7,Cost of Goods Sold,812.80,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+783,2,8,Raw Material Consumed,568.96,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+784,2,9,Purchases of Stock-in-Trade,162.56,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+785,2,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",81.28,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+786,2,11,Employee Benefits Expense,114.30,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+787,2,12,Power and Fuel Expense,63.50,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+788,2,13,Other Manufacturing Expenses,50.80,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+789,2,14,Depreciation and Amortisation Expense,38.10,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+790,2,15,Other Operating Expenses,38.10,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+791,2,16,Total Operating Expenses,1117.60,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+792,2,17,Gross Profit,457.20,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+793,2,18,EBITDA,209.55,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+794,2,19,EBIT,171.45,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+795,2,20,Finance Costs,31.75,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+796,2,21,Exceptional Items,6.35,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+797,2,22,Profit Before Tax,143.51,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+798,2,23,Tax Expense,35.88,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+799,2,24,Profit After Tax,107.63,INR,INR Crores,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+800,2,25,Earnings Per Share,2.15,INR,INR per share,7,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2021-22 / CONSOLIDATED
+801,3,1,Revenue from Operations,1120.00,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+802,3,2,Domestic Sales,806.40,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+803,3,3,Export Sales,313.60,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+804,3,4,Other Operating Income,16.80,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+805,3,5,Other Income,8.96,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+806,3,6,Total Income,1145.76,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+807,3,7,Cost of Goods Sold,716.80,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+808,3,8,Raw Material Consumed,501.76,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+809,3,9,Purchases of Stock-in-Trade,143.36,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+810,3,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",71.68,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+811,3,11,Employee Benefits Expense,100.80,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+812,3,12,Power and Fuel Expense,56.00,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+813,3,13,Other Manufacturing Expenses,44.80,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+814,3,14,Depreciation and Amortisation Expense,33.60,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+815,3,15,Other Operating Expenses,33.60,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+816,3,16,Total Operating Expenses,985.60,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+817,3,17,Gross Profit,403.20,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+818,3,18,EBITDA,184.80,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+819,3,19,EBIT,151.20,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+820,3,20,Finance Costs,28.00,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+821,3,21,Exceptional Items,5.60,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+822,3,22,Profit Before Tax,126.56,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+823,3,23,Tax Expense,31.64,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+824,3,24,Profit After Tax,94.92,INR,INR Crores,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+825,3,25,Earnings Per Share,1.90,INR,INR per share,11,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / STANDALONE
+826,4,1,Revenue from Operations,1422.40,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+827,4,2,Domestic Sales,1024.13,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+828,4,3,Export Sales,398.27,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+829,4,4,Other Operating Income,21.34,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+830,4,5,Other Income,11.38,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+831,4,6,Total Income,1455.12,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+832,4,7,Cost of Goods Sold,910.34,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+833,4,8,Raw Material Consumed,637.24,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+834,4,9,Purchases of Stock-in-Trade,182.07,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+835,4,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",91.03,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+836,4,11,Employee Benefits Expense,128.02,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+837,4,12,Power and Fuel Expense,71.12,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+838,4,13,Other Manufacturing Expenses,56.90,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+839,4,14,Depreciation and Amortisation Expense,42.67,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+840,4,15,Other Operating Expenses,42.67,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+841,4,16,Total Operating Expenses,1251.72,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+842,4,17,Gross Profit,512.06,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+843,4,18,EBITDA,234.69,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+844,4,19,EBIT,192.02,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+845,4,20,Finance Costs,35.56,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+846,4,21,Exceptional Items,7.11,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+847,4,22,Profit Before Tax,160.73,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+848,4,23,Tax Expense,40.18,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+849,4,24,Profit After Tax,120.55,INR,INR Crores,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+850,4,25,Earnings Per Share,2.41,INR,INR per share,15,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2022-23 / CONSOLIDATED
+851,5,1,Revenue from Operations,1254.40,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+852,5,2,Domestic Sales,903.17,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+853,5,3,Export Sales,351.23,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+854,5,4,Other Operating Income,18.82,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+855,5,5,Other Income,10.04,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+856,5,6,Total Income,1283.26,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+857,5,7,Cost of Goods Sold,802.82,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+858,5,8,Raw Material Consumed,561.97,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+859,5,9,Purchases of Stock-in-Trade,160.56,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+860,5,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",80.28,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+861,5,11,Employee Benefits Expense,112.90,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+862,5,12,Power and Fuel Expense,62.72,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+863,5,13,Other Manufacturing Expenses,50.18,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+864,5,14,Depreciation and Amortisation Expense,37.63,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+865,5,15,Other Operating Expenses,37.63,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+866,5,16,Total Operating Expenses,1103.88,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+867,5,17,Gross Profit,451.58,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+868,5,18,EBITDA,206.97,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+869,5,19,EBIT,169.34,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+870,5,20,Finance Costs,31.36,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+871,5,21,Exceptional Items,6.27,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+872,5,22,Profit Before Tax,141.75,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+873,5,23,Tax Expense,35.44,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+874,5,24,Profit After Tax,106.31,INR,INR Crores,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+875,5,25,Earnings Per Share,2.13,INR,INR per share,19,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / STANDALONE
+876,6,1,Revenue from Operations,1593.09,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+877,6,2,Domestic Sales,1147.02,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+878,6,3,Export Sales,446.06,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+879,6,4,Other Operating Income,23.90,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+880,6,5,Other Income,12.74,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+881,6,6,Total Income,1629.73,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+882,6,7,Cost of Goods Sold,1019.58,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+883,6,8,Raw Material Consumed,713.70,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+884,6,9,Purchases of Stock-in-Trade,203.92,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+885,6,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",101.96,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+886,6,11,Employee Benefits Expense,143.38,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+887,6,12,Power and Fuel Expense,79.65,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+888,6,13,Other Manufacturing Expenses,63.72,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+889,6,14,Depreciation and Amortisation Expense,47.79,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+890,6,15,Other Operating Expenses,47.79,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+891,6,16,Total Operating Expenses,1401.91,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+892,6,17,Gross Profit,573.51,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+893,6,18,EBITDA,262.87,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+894,6,19,EBIT,215.08,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+895,6,20,Finance Costs,39.83,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+896,6,21,Exceptional Items,7.97,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+897,6,22,Profit Before Tax,180.02,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+898,6,23,Tax Expense,45.01,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+899,6,24,Profit After Tax,135.01,INR,INR Crores,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+900,6,25,Earnings Per Share,2.70,INR,INR per share,23,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2023-24 / CONSOLIDATED
+901,7,1,Revenue from Operations,1405.00,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+902,7,2,Domestic Sales,1011.60,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+903,7,3,Export Sales,393.40,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+904,7,4,Other Operating Income,21.08,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+905,7,5,Other Income,11.24,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+906,7,6,Total Income,1437.32,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+907,7,7,Cost of Goods Sold,899.20,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+908,7,8,Raw Material Consumed,629.44,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+909,7,9,Purchases of Stock-in-Trade,179.84,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+910,7,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",89.92,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+911,7,11,Employee Benefits Expense,126.45,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+912,7,12,Power and Fuel Expense,70.25,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+913,7,13,Other Manufacturing Expenses,56.20,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+914,7,14,Depreciation and Amortisation Expense,42.15,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+915,7,15,Other Operating Expenses,42.15,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+916,7,16,Total Operating Expenses,1236.40,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+917,7,17,Gross Profit,505.80,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+918,7,18,EBITDA,231.83,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+919,7,19,EBIT,189.68,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+920,7,20,Finance Costs,35.13,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+921,7,21,Exceptional Items,7.03,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+922,7,22,Profit Before Tax,158.76,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+923,7,23,Tax Expense,39.69,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+924,7,24,Profit After Tax,119.07,INR,INR Crores,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+925,7,25,Earnings Per Share,2.38,INR,INR per share,27,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / STANDALONE
+926,8,1,Revenue from Operations,1784.35,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+927,8,2,Domestic Sales,1284.73,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+928,8,3,Export Sales,499.62,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+929,8,4,Other Operating Income,26.77,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+930,8,5,Other Income,14.27,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+931,8,6,Total Income,1825.39,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+932,8,7,Cost of Goods Sold,1141.98,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+933,8,8,Raw Material Consumed,799.39,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+934,8,9,Purchases of Stock-in-Trade,228.40,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+935,8,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",114.20,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+936,8,11,Employee Benefits Expense,160.59,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+937,8,12,Power and Fuel Expense,89.22,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+938,8,13,Other Manufacturing Expenses,71.37,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+939,8,14,Depreciation and Amortisation Expense,53.53,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+940,8,15,Other Operating Expenses,53.53,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+941,8,16,Total Operating Expenses,1570.22,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+942,8,17,Gross Profit,642.37,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+943,8,18,EBITDA,294.43,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+944,8,19,EBIT,240.90,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+945,8,20,Finance Costs,44.61,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+946,8,21,Exceptional Items,8.92,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+947,8,22,Profit Before Tax,201.64,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+948,8,23,Tax Expense,50.41,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+949,8,24,Profit After Tax,151.23,INR,INR Crores,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+950,8,25,Earnings Per Share,3.02,INR,INR per share,31,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2024-25 / CONSOLIDATED
+951,9,1,Revenue from Operations,1573.60,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+952,9,2,Domestic Sales,1132.99,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+953,9,3,Export Sales,440.61,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+954,9,4,Other Operating Income,23.60,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+955,9,5,Other Income,12.59,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+956,9,6,Total Income,1609.79,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+957,9,7,Cost of Goods Sold,1007.10,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+958,9,8,Raw Material Consumed,704.97,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+959,9,9,Purchases of Stock-in-Trade,201.42,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+960,9,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",100.71,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+961,9,11,Employee Benefits Expense,141.62,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+962,9,12,Power and Fuel Expense,78.68,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+963,9,13,Other Manufacturing Expenses,62.94,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+964,9,14,Depreciation and Amortisation Expense,47.21,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+965,9,15,Other Operating Expenses,47.21,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+966,9,16,Total Operating Expenses,1384.76,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+967,9,17,Gross Profit,566.50,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+968,9,18,EBITDA,259.65,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+969,9,19,EBIT,212.44,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+970,9,20,Finance Costs,39.34,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+971,9,21,Exceptional Items,7.87,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+972,9,22,Profit Before Tax,177.82,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+973,9,23,Tax Expense,44.46,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+974,9,24,Profit After Tax,133.36,INR,INR Crores,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+975,9,25,Earnings Per Share,2.67,INR,INR per share,35,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / STANDALONE
+976,10,1,Revenue from Operations,1998.47,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+977,10,2,Domestic Sales,1438.90,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+978,10,3,Export Sales,559.57,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+979,10,4,Other Operating Income,29.98,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+980,10,5,Other Income,15.99,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+981,10,6,Total Income,2044.44,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+982,10,7,Cost of Goods Sold,1279.02,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+983,10,8,Raw Material Consumed,895.32,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+984,10,9,Purchases of Stock-in-Trade,255.80,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+985,10,10,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",127.90,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+986,10,11,Employee Benefits Expense,179.86,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+987,10,12,Power and Fuel Expense,99.92,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+988,10,13,Other Manufacturing Expenses,79.94,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+989,10,14,Depreciation and Amortisation Expense,59.95,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+990,10,15,Other Operating Expenses,59.95,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+991,10,16,Total Operating Expenses,1758.64,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+992,10,17,Gross Profit,719.45,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+993,10,18,EBITDA,329.76,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+994,10,19,EBIT,269.81,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+995,10,20,Finance Costs,49.96,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+996,10,21,Exceptional Items,9.99,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+997,10,22,Profit Before Tax,225.85,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+998,10,23,Tax Expense,56.46,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+999,10,24,Profit After Tax,169.39,INR,INR Crores,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED
+1000,10,25,Earnings Per Share,3.39,INR,INR per share,39,,f,SYNTHETIC MODEL: rule-based manufacturing estimate; not actual company data. FY2025-26 / CONSOLIDATED

@@ -1,0 +1,3 @@
+reporting_basis_id,basis_code,basis_name,description
+1,STANDALONE,Standalone,Individual legal entity financial statements
+2,CONSOLIDATED,Consolidated,Parent and entities included in consolidated financial statements

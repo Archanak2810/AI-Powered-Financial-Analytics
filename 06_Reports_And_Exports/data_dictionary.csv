@@ -1,0 +1,182 @@
+schema_name,table_name,column_name,data_type,is_nullable,is_primary_key,description
+annual_report,accounting_policies,policy_id,bigint,NO,YES,Standard relational column for policy_id
+annual_report,accounting_policies,report_id,bigint,NO,NO,Standard relational column for report_id
+annual_report,accounting_policies,policy_area,character varying,NO,NO,Standard relational column for policy_area
+annual_report,accounting_policies,policy_title,character varying,NO,NO,Standard relational column for policy_title
+annual_report,accounting_policies,policy_description,text,YES,NO,Standard relational column for policy_description
+annual_report,accounting_policies,change_from_prior_year,boolean,YES,NO,Standard relational column for change_from_prior_year
+annual_report,accounting_policies,impact_amount,numeric,YES,NO,Standard relational column for impact_amount
+annual_report,accounting_policies,source_id,bigint,YES,NO,Standard relational column for source_id
+annual_report,annual_report_sections,section_id,bigint,NO,YES,Standard relational column for section_id
+annual_report,annual_report_sections,report_id,bigint,NO,NO,Standard relational column for report_id
+annual_report,annual_report_sections,section_code,character varying,NO,NO,Standard relational column for section_code
+annual_report,annual_report_sections,section_title,character varying,NO,NO,Standard relational column for section_title
+annual_report,annual_report_sections,start_page,integer,YES,NO,Standard relational column for start_page
+annual_report,annual_report_sections,end_page,integer,YES,NO,Standard relational column for end_page
+annual_report,annual_report_sections,source_id,bigint,YES,NO,Standard relational column for source_id
+annual_report,annual_reports,report_id,bigint,NO,YES,Standard relational column for report_id
+annual_report,annual_reports,period_id,bigint,NO,NO,Standard relational column for period_id
+annual_report,annual_reports,reporting_basis_id,smallint,NO,NO,Standard relational column for reporting_basis_id
+annual_report,annual_reports,report_title,character varying,NO,NO,Standard relational column for report_title
+annual_report,annual_reports,publication_date,date,YES,NO,Standard relational column for publication_date
+annual_report,annual_reports,report_url,text,YES,NO,Standard relational column for report_url
+annual_report,annual_reports,source_file_name,character varying,YES,NO,Standard relational column for source_file_name
+annual_report,annual_reports,reporting_currency,character,NO,NO,Standard relational column for reporting_currency
+annual_report,annual_reports,presentation_unit,character varying,NO,NO,Standard relational column for presentation_unit
+annual_report,annual_reports,accounting_framework,character varying,YES,NO,Standard relational column for accounting_framework
+annual_report,annual_reports,data_origin,character varying,NO,NO,Standard relational column for data_origin
+annual_report,annual_reports,generated_dataset_version,character varying,NO,NO,Standard relational column for generated_dataset_version
+annual_report,annual_reports,generation_run_code,character varying,YES,NO,Standard relational column for generation_run_code
+annual_report,annual_reports,extraction_status,character varying,NO,NO,Standard relational column for extraction_status
+annual_report,annual_reports,created_at,timestamp with time zone,NO,NO,Standard relational column for created_at
+annual_report,audit_reports,audit_report_id,bigint,NO,YES,Standard relational column for audit_report_id
+annual_report,audit_reports,report_id,bigint,NO,NO,Standard relational column for report_id
+annual_report,audit_reports,auditor_name,character varying,YES,NO,Standard relational column for auditor_name
+annual_report,audit_reports,audit_opinion,character varying,YES,NO,Standard relational column for audit_opinion
+annual_report,audit_reports,emphasis_of_matter,text,YES,NO,Standard relational column for emphasis_of_matter
+annual_report,audit_reports,key_audit_matters,text,YES,NO,Standard relational column for key_audit_matters
+annual_report,audit_reports,qualification_details,text,YES,NO,Standard relational column for qualification_details
+annual_report,audit_reports,going_concern_observation,text,YES,NO,Standard relational column for going_concern_observation
+annual_report,audit_reports,source_id,bigint,YES,NO,Standard relational column for source_id
+annual_report,source_documents,source_id,bigint,NO,YES,Standard relational column for source_id
+annual_report,source_documents,report_id,bigint,NO,NO,Standard relational column for report_id
+annual_report,source_documents,document_type,character varying,NO,NO,Standard relational column for document_type
+annual_report,source_documents,document_title,character varying,YES,NO,Standard relational column for document_title
+annual_report,source_documents,source_url,text,YES,NO,Standard relational column for source_url
+annual_report,source_documents,local_file_path,text,YES,NO,Standard relational column for local_file_path
+annual_report,source_documents,page_number,integer,YES,NO,Standard relational column for page_number
+annual_report,source_documents,printed_page_label,character varying,YES,NO,Standard relational column for printed_page_label
+annual_report,source_documents,section_heading,character varying,YES,NO,Standard relational column for section_heading
+annual_report,source_documents,excerpt_reference,text,YES,NO,Standard relational column for excerpt_reference
+annual_report,source_documents,document_origin,character varying,NO,NO,Standard relational column for document_origin
+annual_report,source_documents,accessed_at,timestamp with time zone,YES,NO,Standard relational column for accessed_at
+company_master,companies,company_id,bigint,NO,YES,Standard relational column for company_id
+company_master,companies,company_code,character varying,NO,NO,Standard relational column for company_code
+company_master,companies,company_name,character varying,NO,NO,Standard relational column for company_name
+company_master,companies,legal_name,character varying,NO,NO,Standard relational column for legal_name
+company_master,companies,fictional_company_flag,boolean,NO,NO,Standard relational column for fictional_company_flag
+company_master,companies,business_model,character varying,NO,NO,Standard relational column for business_model
+company_master,companies,industry_name,character varying,YES,NO,Standard relational column for industry_name
+company_master,companies,sector_name,character varying,YES,NO,Standard relational column for sector_name
+company_master,companies,registered_country,character,NO,NO,Standard relational column for registered_country
+company_master,companies,functional_currency,character,NO,NO,Standard relational column for functional_currency
+company_master,companies,company_description,text,YES,NO,Standard relational column for company_description
+company_master,companies,created_at,timestamp with time zone,NO,NO,Standard relational column for created_at
+company_master,currencies,currency_code,character,NO,YES,Standard relational column for currency_code
+company_master,currencies,currency_name,character varying,NO,NO,Standard relational column for currency_name
+company_master,currencies,minor_unit,smallint,NO,NO,Standard relational column for minor_unit
+company_master,dataset_metadata,dataset_metadata_id,bigint,NO,YES,Standard relational column for dataset_metadata_id
+company_master,dataset_metadata,dataset_name,character varying,NO,NO,Standard relational column for dataset_name
+company_master,dataset_metadata,dataset_version,character varying,NO,NO,Standard relational column for dataset_version
+company_master,dataset_metadata,dataset_description,text,YES,NO,Standard relational column for dataset_description
+company_master,dataset_metadata,generation_method,character varying,NO,NO,Standard relational column for generation_method
+company_master,dataset_metadata,random_seed,bigint,YES,NO,Standard relational column for random_seed
+company_master,dataset_metadata,created_at,timestamp with time zone,NO,NO,Standard relational column for created_at
+company_master,dataset_metadata,approved_status,character varying,NO,NO,Standard relational column for approved_status
+company_master,reporting_bases,reporting_basis_id,smallint,NO,YES,Standard relational column for reporting_basis_id
+company_master,reporting_bases,basis_code,character varying,NO,NO,Standard relational column for basis_code
+company_master,reporting_bases,basis_name,character varying,NO,NO,Standard relational column for basis_name
+company_master,reporting_bases,description,text,YES,NO,Standard relational column for description
+company_master,reporting_periods,period_id,bigint,NO,YES,Standard relational column for period_id
+company_master,reporting_periods,company_id,bigint,NO,NO,Standard relational column for company_id
+company_master,reporting_periods,fiscal_year_label,character varying,NO,NO,Standard relational column for fiscal_year_label
+company_master,reporting_periods,period_start,date,NO,NO,Standard relational column for period_start
+company_master,reporting_periods,period_end,date,NO,NO,Standard relational column for period_end
+company_master,reporting_periods,fiscal_year_number,smallint,NO,NO,Standard relational column for fiscal_year_number
+financial_master,classification_rules,classification_rule_id,bigint,NO,YES,Standard relational column for classification_rule_id
+financial_master,classification_rules,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_master,classification_rules,classification_name,character varying,NO,NO,Standard relational column for classification_name
+financial_master,classification_rules,valid_from,date,YES,NO,Standard relational column for valid_from
+financial_master,classification_rules,valid_to,date,YES,NO,Standard relational column for valid_to
+financial_master,classification_rules,rationale,text,NO,NO,Standard relational column for rationale
+financial_master,financial_line_items,line_item_id,bigint,NO,YES,Standard relational column for line_item_id
+financial_master,financial_line_items,line_item_code,character varying,NO,NO,Standard relational column for line_item_code
+financial_master,financial_line_items,standard_label,character varying,NO,NO,Standard relational column for standard_label
+financial_master,financial_line_items,statement_type,character varying,NO,NO,Standard relational column for statement_type
+financial_master,financial_line_items,parent_line_item_id,bigint,YES,NO,Standard relational column for parent_line_item_id
+financial_master,financial_line_items,reporting_class,character varying,YES,NO,Standard relational column for reporting_class
+financial_master,financial_line_items,normal_balance,character varying,YES,NO,Standard relational column for normal_balance
+financial_master,financial_line_items,is_total_line,boolean,NO,NO,Standard relational column for is_total_line
+financial_master,financial_line_items,is_key_metric,boolean,NO,NO,Standard relational column for is_key_metric
+financial_master,financial_line_items,description,text,YES,NO,Standard relational column for description
+financial_master,line_item_mappings,mapping_id,bigint,NO,YES,Standard relational column for mapping_id
+financial_master,line_item_mappings,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_master,line_item_mappings,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_master,line_item_mappings,reported_label,character varying,NO,NO,Standard relational column for reported_label
+financial_master,line_item_mappings,note_reference,character varying,YES,NO,Standard relational column for note_reference
+financial_master,line_item_mappings,mapping_confidence,numeric,YES,NO,Standard relational column for mapping_confidence
+financial_master,line_item_mappings,mapping_rationale,text,YES,NO,Standard relational column for mapping_rationale
+financial_master,metric_master,metric_id,bigint,NO,YES,Standard relational column for metric_id
+financial_master,metric_master,metric_code,character varying,NO,NO,Standard relational column for metric_code
+financial_master,metric_master,metric_name,character varying,NO,NO,Standard relational column for metric_name
+financial_master,metric_master,metric_category,character varying,NO,NO,Standard relational column for metric_category
+financial_master,metric_master,formula_text,text,NO,NO,Standard relational column for formula_text
+financial_master,metric_master,numerator_definition,text,YES,NO,Standard relational column for numerator_definition
+financial_master,metric_master,denominator_definition,text,YES,NO,Standard relational column for denominator_definition
+financial_master,metric_master,unit_of_measure,character varying,YES,NO,Standard relational column for unit_of_measure
+financial_master,metric_master,interpretation_guidance,text,YES,NO,Standard relational column for interpretation_guidance
+financial_master,metric_master,applicable_business_type,character varying,YES,NO,Standard relational column for applicable_business_type
+financial_master,metric_master,requires_average_balance,boolean,NO,NO,Standard relational column for requires_average_balance
+financial_statements,analytical_reclassifications,reclassification_id,bigint,NO,YES,Standard relational column for reclassification_id
+financial_statements,analytical_reclassifications,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_statements,analytical_reclassifications,source_line_item_id,bigint,NO,NO,Standard relational column for source_line_item_id
+financial_statements,analytical_reclassifications,target_line_item_id,bigint,NO,NO,Standard relational column for target_line_item_id
+financial_statements,analytical_reclassifications,amount,numeric,NO,NO,Standard relational column for amount
+financial_statements,analytical_reclassifications,rationale,text,NO,NO,Standard relational column for rationale
+financial_statements,analytical_reclassifications,prepared_by,character varying,YES,NO,Standard relational column for prepared_by
+financial_statements,analytical_reclassifications,approved_status,character varying,NO,NO,Standard relational column for approved_status
+financial_statements,balance_sheet_lines,balance_line_id,bigint,NO,YES,Standard relational column for balance_line_id
+financial_statements,balance_sheet_lines,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_statements,balance_sheet_lines,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_statements,balance_sheet_lines,reported_label,character varying,NO,NO,Standard relational column for reported_label
+financial_statements,balance_sheet_lines,amount,numeric,NO,NO,Standard relational column for amount
+financial_statements,balance_sheet_lines,currency_code,character,NO,NO,Standard relational column for currency_code
+financial_statements,balance_sheet_lines,presentation_unit,character varying,NO,NO,Standard relational column for presentation_unit
+financial_statements,balance_sheet_lines,balance_date,date,NO,NO,Standard relational column for balance_date
+financial_statements,balance_sheet_lines,source_id,bigint,YES,NO,Standard relational column for source_id
+financial_statements,balance_sheet_lines,note_reference,character varying,YES,NO,Standard relational column for note_reference
+financial_statements,balance_sheet_lines,extraction_note,text,YES,NO,Standard relational column for extraction_note
+financial_statements,cash_flow_lines,cash_flow_line_id,bigint,NO,YES,Standard relational column for cash_flow_line_id
+financial_statements,cash_flow_lines,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_statements,cash_flow_lines,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_statements,cash_flow_lines,activity_type,character varying,NO,NO,Standard relational column for activity_type
+financial_statements,cash_flow_lines,reported_label,character varying,NO,NO,Standard relational column for reported_label
+financial_statements,cash_flow_lines,amount,numeric,NO,NO,Standard relational column for amount
+financial_statements,cash_flow_lines,currency_code,character,NO,NO,Standard relational column for currency_code
+financial_statements,cash_flow_lines,presentation_unit,character varying,NO,NO,Standard relational column for presentation_unit
+financial_statements,cash_flow_lines,source_id,bigint,YES,NO,Standard relational column for source_id
+financial_statements,cash_flow_lines,note_reference,character varying,YES,NO,Standard relational column for note_reference
+financial_statements,equity_movement_lines,equity_movement_id,bigint,NO,YES,Standard relational column for equity_movement_id
+financial_statements,equity_movement_lines,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_statements,equity_movement_lines,equity_component,character varying,NO,NO,Standard relational column for equity_component
+financial_statements,equity_movement_lines,movement_type,character varying,NO,NO,Standard relational column for movement_type
+financial_statements,equity_movement_lines,opening_amount,numeric,YES,NO,Standard relational column for opening_amount
+financial_statements,equity_movement_lines,movement_amount,numeric,YES,NO,Standard relational column for movement_amount
+financial_statements,equity_movement_lines,closing_amount,numeric,YES,NO,Standard relational column for closing_amount
+financial_statements,equity_movement_lines,source_id,bigint,YES,NO,Standard relational column for source_id
+financial_statements,equity_movement_lines,note_reference,character varying,YES,NO,Standard relational column for note_reference
+financial_statements,income_statement_lines,income_line_id,bigint,NO,YES,Standard relational column for income_line_id
+financial_statements,income_statement_lines,report_id,bigint,NO,NO,Standard relational column for report_id
+financial_statements,income_statement_lines,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_statements,income_statement_lines,reported_label,character varying,NO,NO,Standard relational column for reported_label
+financial_statements,income_statement_lines,amount,numeric,NO,NO,Standard relational column for amount
+financial_statements,income_statement_lines,currency_code,character,NO,NO,Standard relational column for currency_code
+financial_statements,income_statement_lines,presentation_unit,character varying,NO,NO,Standard relational column for presentation_unit
+financial_statements,income_statement_lines,source_id,bigint,YES,NO,Standard relational column for source_id
+financial_statements,income_statement_lines,note_reference,character varying,YES,NO,Standard relational column for note_reference
+financial_statements,income_statement_lines,comparative_year_flag,boolean,NO,NO,Standard relational column for comparative_year_flag
+financial_statements,income_statement_lines,extraction_note,text,YES,NO,Standard relational column for extraction_note
+financial_statements,stage_4d3_opening_balance_schedule,opening_balance_id,bigint,NO,YES,Standard relational column for opening_balance_id
+financial_statements,stage_4d3_opening_balance_schedule,fiscal_year_label,character varying,NO,NO,Standard relational column for fiscal_year_label
+financial_statements,stage_4d3_opening_balance_schedule,basis_code,character varying,NO,NO,Standard relational column for basis_code
+financial_statements,stage_4d3_opening_balance_schedule,line_item_id,bigint,NO,NO,Standard relational column for line_item_id
+financial_statements,stage_4d3_opening_balance_schedule,line_item_code,character varying,NO,NO,Standard relational column for line_item_code
+financial_statements,stage_4d3_opening_balance_schedule,standard_label,character varying,NO,NO,Standard relational column for standard_label
+financial_statements,stage_4d3_opening_balance_schedule,amount,numeric,NO,NO,Standard relational column for amount
+financial_statements,stage_4d3_opening_balance_schedule,currency_code,character,NO,NO,Standard relational column for currency_code
+financial_statements,stage_4d3_opening_balance_schedule,presentation_unit,character varying,NO,NO,Standard relational column for presentation_unit
+financial_statements,stage_4d3_opening_balance_schedule,assumption_method,character varying,NO,NO,Standard relational column for assumption_method
+financial_statements,stage_4d3_opening_balance_schedule,assumption_note,text,NO,NO,Standard relational column for assumption_note
+financial_statements,stage_4d3_opening_balance_schedule,source_report_id,bigint,NO,NO,Standard relational column for source_report_id
+financial_statements,stage_4d3_opening_balance_schedule,data_origin,character varying,NO,NO,Standard relational column for data_origin
+financial_statements,stage_4d3_opening_balance_schedule,created_at,timestamp with time zone,NO,NO,Standard relational column for created_at

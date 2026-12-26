@@ -1,0 +1,161 @@
+cash_flow_line_id,report_id,line_item_id,activity_type,reported_label,amount,currency_code,presentation_unit,source_id,note_reference
+1,1,55,OPERATING,Cash Flow from Operating Activities,130.71,INR,INR Crores,,Synthetic operating section total
+2,1,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,113.00,INR,INR Crores,,Profit before tax
+3,1,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,30.00,INR,INR Crores,,Depreciation adjustment
+4,1,58,OPERATING,Finance Costs - Cash Flow Adjustment,25.00,INR,INR Crores,,Finance cost adjustment
+5,1,59,OPERATING,Changes in Working Capital,-9.04,INR,INR Crores,,Synthetic working capital assumption
+6,1,60,OPERATING,Income Tax Paid,-28.25,INR,INR Crores,,Tax paid assumption
+7,1,61,OPERATING,Net Cash from Operating Activities,130.71,INR,INR Crores,,Net cash from operating activities
+8,1,62,INVESTING,"Purchase of Property, Plant and Equipment",-587.82,INR,INR Crores,,Synthetic capital expenditure assumption
+9,1,63,INVESTING,Purchase of Investments,-45.22,INR,INR Crores,,Synthetic investment purchase assumption
+11,1,65,FINANCING,Net Proceeds from / Repayment of Borrowings,-5754.43,INR,INR Crores,,Synthetic balancing financing component
+12,1,66,FINANCING,Dividends Paid,-8.48,INR,INR Crores,,Synthetic dividend assumption
+13,1,67,FINANCING,Net Cash from Financing Activities,-5762.91,INR,INR Crores,,Net cash from financing activities
+14,1,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,-6265.23,INR,INR Crores,,Net increase or decrease in cash
+15,1,69,RECONCILIATION,Opening Cash and Cash Equivalents,7100.00,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+16,1,70,RECONCILIATION,Closing Cash and Cash Equivalents,834.77,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+17,2,55,OPERATING,Cash Flow from Operating Activities,166.00,INR,INR Crores,,Synthetic operating section total
+18,2,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,143.51,INR,INR Crores,,Profit before tax
+19,2,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,38.10,INR,INR Crores,,Depreciation adjustment
+20,2,58,OPERATING,Finance Costs - Cash Flow Adjustment,31.75,INR,INR Crores,,Finance cost adjustment
+21,2,59,OPERATING,Changes in Working Capital,-11.48,INR,INR Crores,,Synthetic working capital assumption
+22,2,60,OPERATING,Income Tax Paid,-35.88,INR,INR Crores,,Tax paid assumption
+23,2,61,OPERATING,Net Cash from Operating Activities,166.00,INR,INR Crores,,Net cash from operating activities
+24,2,62,INVESTING,"Purchase of Property, Plant and Equipment",-746.53,INR,INR Crores,,Synthetic capital expenditure assumption
+25,2,63,INVESTING,Purchase of Investments,-57.43,INR,INR Crores,,Synthetic investment purchase assumption
+27,2,65,FINANCING,Net Proceeds from / Repayment of Borrowings,-5391.15,INR,INR Crores,,Synthetic balancing financing component
+28,2,66,FINANCING,Dividends Paid,-10.76,INR,INR Crores,,Synthetic dividend assumption
+29,2,67,FINANCING,Net Cash from Financing Activities,-5401.91,INR,INR Crores,,Net cash from financing activities
+30,2,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,-6039.86,INR,INR Crores,,Net increase or decrease in cash
+31,2,69,RECONCILIATION,Opening Cash and Cash Equivalents,7100.00,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+32,2,70,RECONCILIATION,Closing Cash and Cash Equivalents,1060.14,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+33,3,55,OPERATING,Cash Flow from Operating Activities,146.40,INR,INR Crores,,Synthetic operating section total
+34,3,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,126.56,INR,INR Crores,,Profit before tax
+35,3,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,33.60,INR,INR Crores,,Depreciation adjustment
+36,3,58,OPERATING,Finance Costs - Cash Flow Adjustment,28.00,INR,INR Crores,,Finance cost adjustment
+37,3,59,OPERATING,Changes in Working Capital,-10.12,INR,INR Crores,,Synthetic working capital assumption
+38,3,60,OPERATING,Income Tax Paid,-31.64,INR,INR Crores,,Tax paid assumption
+39,3,61,OPERATING,Net Cash from Operating Activities,146.40,INR,INR Crores,,Net cash from operating activities
+40,3,62,INVESTING,"Purchase of Property, Plant and Equipment",-658.35,INR,INR Crores,,Synthetic capital expenditure assumption
+41,3,63,INVESTING,Purchase of Investments,-50.64,INR,INR Crores,,Synthetic investment purchase assumption
+43,3,65,FINANCING,Net Proceeds from / Repayment of Borrowings,672.26,INR,INR Crores,,Synthetic balancing financing component
+44,3,66,FINANCING,Dividends Paid,-9.49,INR,INR Crores,,Synthetic dividend assumption
+45,3,67,FINANCING,Net Cash from Financing Activities,662.77,INR,INR Crores,,Net cash from financing activities
+46,3,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,100.17,INR,INR Crores,,Net increase or decrease in cash
+47,3,69,RECONCILIATION,Opening Cash and Cash Equivalents,834.77,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+48,3,70,RECONCILIATION,Closing Cash and Cash Equivalents,934.94,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+49,4,55,OPERATING,Cash Flow from Operating Activities,185.92,INR,INR Crores,,Synthetic operating section total
+50,4,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,160.73,INR,INR Crores,,Profit before tax
+51,4,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,42.67,INR,INR Crores,,Depreciation adjustment
+52,4,58,OPERATING,Finance Costs - Cash Flow Adjustment,35.56,INR,INR Crores,,Finance cost adjustment
+53,4,59,OPERATING,Changes in Working Capital,-12.86,INR,INR Crores,,Synthetic working capital assumption
+54,4,60,OPERATING,Income Tax Paid,-40.18,INR,INR Crores,,Tax paid assumption
+55,4,61,OPERATING,Net Cash from Operating Activities,185.92,INR,INR Crores,,Net cash from operating activities
+56,4,62,INVESTING,"Purchase of Property, Plant and Equipment",-836.11,INR,INR Crores,,Synthetic capital expenditure assumption
+57,4,63,INVESTING,Purchase of Investments,-64.32,INR,INR Crores,,Synthetic investment purchase assumption
+58,4,64,INVESTING,Net Cash from Investing Activities,-900.43,INR,INR Crores,,Net cash from investing activities
+59,4,65,FINANCING,Net Proceeds from / Repayment of Borrowings,853.80,INR,INR Crores,,Synthetic balancing financing component
+60,4,66,FINANCING,Dividends Paid,-12.06,INR,INR Crores,,Synthetic dividend assumption
+61,4,67,FINANCING,Net Cash from Financing Activities,841.74,INR,INR Crores,,Net cash from financing activities
+62,4,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,127.23,INR,INR Crores,,Net increase or decrease in cash
+63,4,69,RECONCILIATION,Opening Cash and Cash Equivalents,1060.14,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+64,4,70,RECONCILIATION,Closing Cash and Cash Equivalents,1187.37,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+65,5,55,OPERATING,Cash Flow from Operating Activities,163.96,INR,INR Crores,,Synthetic operating section total
+66,5,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,141.75,INR,INR Crores,,Profit before tax
+67,5,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,37.63,INR,INR Crores,,Depreciation adjustment
+68,5,58,OPERATING,Finance Costs - Cash Flow Adjustment,31.36,INR,INR Crores,,Finance cost adjustment
+69,5,59,OPERATING,Changes in Working Capital,-11.34,INR,INR Crores,,Synthetic working capital assumption
+70,5,60,OPERATING,Income Tax Paid,-35.44,INR,INR Crores,,Tax paid assumption
+71,5,61,OPERATING,Net Cash from Operating Activities,163.96,INR,INR Crores,,Net cash from operating activities
+72,5,62,INVESTING,"Purchase of Property, Plant and Equipment",-737.36,INR,INR Crores,,Synthetic capital expenditure assumption
+73,5,63,INVESTING,Purchase of Investments,-56.72,INR,INR Crores,,Synthetic investment purchase assumption
+74,5,64,INVESTING,Net Cash from Investing Activities,-794.08,INR,INR Crores,,Net cash from investing activities
+75,5,65,FINANCING,Net Proceeds from / Repayment of Borrowings,752.95,INR,INR Crores,,Synthetic balancing financing component
+76,5,66,FINANCING,Dividends Paid,-10.63,INR,INR Crores,,Synthetic dividend assumption
+77,5,67,FINANCING,Net Cash from Financing Activities,742.32,INR,INR Crores,,Net cash from financing activities
+78,5,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,112.20,INR,INR Crores,,Net increase or decrease in cash
+79,5,69,RECONCILIATION,Opening Cash and Cash Equivalents,934.94,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+80,5,70,RECONCILIATION,Closing Cash and Cash Equivalents,1047.14,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+81,6,55,OPERATING,Cash Flow from Operating Activities,208.23,INR,INR Crores,,Synthetic operating section total
+82,6,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,180.02,INR,INR Crores,,Profit before tax
+83,6,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,47.79,INR,INR Crores,,Depreciation adjustment
+84,6,58,OPERATING,Finance Costs - Cash Flow Adjustment,39.83,INR,INR Crores,,Finance cost adjustment
+85,6,59,OPERATING,Changes in Working Capital,-14.40,INR,INR Crores,,Synthetic working capital assumption
+86,6,60,OPERATING,Income Tax Paid,-45.01,INR,INR Crores,,Tax paid assumption
+87,6,61,OPERATING,Net Cash from Operating Activities,208.23,INR,INR Crores,,Net cash from operating activities
+88,6,62,INVESTING,"Purchase of Property, Plant and Equipment",-936.44,INR,INR Crores,,Synthetic capital expenditure assumption
+89,6,63,INVESTING,Purchase of Investments,-72.03,INR,INR Crores,,Synthetic investment purchase assumption
+91,6,65,FINANCING,Net Proceeds from / Repayment of Borrowings,956.24,INR,INR Crores,,Synthetic balancing financing component
+92,6,66,FINANCING,Dividends Paid,-13.50,INR,INR Crores,,Synthetic dividend assumption
+93,6,67,FINANCING,Net Cash from Financing Activities,942.74,INR,INR Crores,,Net cash from financing activities
+94,6,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,142.49,INR,INR Crores,,Net increase or decrease in cash
+95,6,69,RECONCILIATION,Opening Cash and Cash Equivalents,1187.37,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+96,6,70,RECONCILIATION,Closing Cash and Cash Equivalents,1329.86,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+97,7,55,OPERATING,Cash Flow from Operating Activities,183.65,INR,INR Crores,,Synthetic operating section total
+98,7,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,158.76,INR,INR Crores,,Profit before tax
+99,7,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,42.15,INR,INR Crores,,Depreciation adjustment
+100,7,58,OPERATING,Finance Costs - Cash Flow Adjustment,35.13,INR,INR Crores,,Finance cost adjustment
+101,7,59,OPERATING,Changes in Working Capital,-12.70,INR,INR Crores,,Synthetic working capital assumption
+102,7,60,OPERATING,Income Tax Paid,-39.69,INR,INR Crores,,Tax paid assumption
+103,7,61,OPERATING,Net Cash from Operating Activities,183.65,INR,INR Crores,,Net cash from operating activities
+104,7,62,INVESTING,"Purchase of Property, Plant and Equipment",-825.88,INR,INR Crores,,Synthetic capital expenditure assumption
+105,7,63,INVESTING,Purchase of Investments,-63.53,INR,INR Crores,,Synthetic investment purchase assumption
+106,7,64,INVESTING,Net Cash from Investing Activities,-889.41,INR,INR Crores,,Net cash from investing activities
+107,7,65,FINANCING,Net Proceeds from / Repayment of Borrowings,843.39,INR,INR Crores,,Synthetic balancing financing component
+108,7,66,FINANCING,Dividends Paid,-11.91,INR,INR Crores,,Synthetic dividend assumption
+109,7,67,FINANCING,Net Cash from Financing Activities,831.48,INR,INR Crores,,Net cash from financing activities
+110,7,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,125.72,INR,INR Crores,,Net increase or decrease in cash
+111,7,69,RECONCILIATION,Opening Cash and Cash Equivalents,1047.14,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+112,7,70,RECONCILIATION,Closing Cash and Cash Equivalents,1172.86,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+113,8,55,OPERATING,Cash Flow from Operating Activities,233.24,INR,INR Crores,,Synthetic operating section total
+114,8,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,201.64,INR,INR Crores,,Profit before tax
+115,8,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,53.53,INR,INR Crores,,Depreciation adjustment
+116,8,58,OPERATING,Finance Costs - Cash Flow Adjustment,44.61,INR,INR Crores,,Finance cost adjustment
+117,8,59,OPERATING,Changes in Working Capital,-16.13,INR,INR Crores,,Synthetic working capital assumption
+118,8,60,OPERATING,Income Tax Paid,-50.41,INR,INR Crores,,Tax paid assumption
+119,8,61,OPERATING,Net Cash from Operating Activities,233.24,INR,INR Crores,,Net cash from operating activities
+120,8,62,INVESTING,"Purchase of Property, Plant and Equipment",-1048.87,INR,INR Crores,,Synthetic capital expenditure assumption
+121,8,63,INVESTING,Purchase of Investments,-80.68,INR,INR Crores,,Synthetic investment purchase assumption
+122,8,64,INVESTING,Net Cash from Investing Activities,-1129.55,INR,INR Crores,,Net cash from investing activities
+123,8,65,FINANCING,Net Proceeds from / Repayment of Borrowings,1071.08,INR,INR Crores,,Synthetic balancing financing component
+124,8,66,FINANCING,Dividends Paid,-15.12,INR,INR Crores,,Synthetic dividend assumption
+125,8,67,FINANCING,Net Cash from Financing Activities,1055.96,INR,INR Crores,,Net cash from financing activities
+126,8,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,159.65,INR,INR Crores,,Net increase or decrease in cash
+127,8,69,RECONCILIATION,Opening Cash and Cash Equivalents,1329.86,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+128,8,70,RECONCILIATION,Closing Cash and Cash Equivalents,1489.51,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+129,9,55,OPERATING,Cash Flow from Operating Activities,205.68,INR,INR Crores,,Synthetic operating section total
+130,9,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,177.82,INR,INR Crores,,Profit before tax
+131,9,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,47.21,INR,INR Crores,,Depreciation adjustment
+132,9,58,OPERATING,Finance Costs - Cash Flow Adjustment,39.34,INR,INR Crores,,Finance cost adjustment
+133,9,59,OPERATING,Changes in Working Capital,-14.23,INR,INR Crores,,Synthetic working capital assumption
+134,9,60,OPERATING,Income Tax Paid,-44.46,INR,INR Crores,,Tax paid assumption
+135,9,61,OPERATING,Net Cash from Operating Activities,205.68,INR,INR Crores,,Net cash from operating activities
+136,9,62,INVESTING,"Purchase of Property, Plant and Equipment",-924.99,INR,INR Crores,,Synthetic capital expenditure assumption
+137,9,63,INVESTING,Purchase of Investments,-71.15,INR,INR Crores,,Synthetic investment purchase assumption
+138,9,64,INVESTING,Net Cash from Investing Activities,-996.14,INR,INR Crores,,Net cash from investing activities
+139,9,65,FINANCING,Net Proceeds from / Repayment of Borrowings,944.53,INR,INR Crores,,Synthetic balancing financing component
+140,9,66,FINANCING,Dividends Paid,-13.34,INR,INR Crores,,Synthetic dividend assumption
+141,9,67,FINANCING,Net Cash from Financing Activities,931.19,INR,INR Crores,,Net cash from financing activities
+142,9,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,140.73,INR,INR Crores,,Net increase or decrease in cash
+143,9,69,RECONCILIATION,Opening Cash and Cash Equivalents,1172.86,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+144,9,70,RECONCILIATION,Closing Cash and Cash Equivalents,1313.59,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+145,10,55,OPERATING,Cash Flow from Operating Activities,261.23,INR,INR Crores,,Synthetic operating section total
+146,10,56,OPERATING,Profit Before Tax - Cash Flow Reconciliation,225.85,INR,INR Crores,,Profit before tax
+147,10,57,OPERATING,Depreciation and Amortisation - Cash Flow Adjustment,59.95,INR,INR Crores,,Depreciation adjustment
+148,10,58,OPERATING,Finance Costs - Cash Flow Adjustment,49.96,INR,INR Crores,,Finance cost adjustment
+149,10,59,OPERATING,Changes in Working Capital,-18.07,INR,INR Crores,,Synthetic working capital assumption
+150,10,60,OPERATING,Income Tax Paid,-56.46,INR,INR Crores,,Tax paid assumption
+151,10,61,OPERATING,Net Cash from Operating Activities,261.23,INR,INR Crores,,Net cash from operating activities
+152,10,62,INVESTING,"Purchase of Property, Plant and Equipment",-1174.74,INR,INR Crores,,Synthetic capital expenditure assumption
+153,10,63,INVESTING,Purchase of Investments,-90.36,INR,INR Crores,,Synthetic investment purchase assumption
+154,10,64,INVESTING,Net Cash from Investing Activities,-1265.10,INR,INR Crores,,Net cash from investing activities
+155,10,65,FINANCING,Net Proceeds from / Repayment of Borrowings,1199.57,INR,INR Crores,,Synthetic balancing financing component
+156,10,66,FINANCING,Dividends Paid,-16.94,INR,INR Crores,,Synthetic dividend assumption
+157,10,67,FINANCING,Net Cash from Financing Activities,1182.63,INR,INR Crores,,Net cash from financing activities
+158,10,68,RECONCILIATION,Net Increase / Decrease in Cash and Cash Equivalents,178.76,INR,INR Crores,,Net increase or decrease in cash
+159,10,69,RECONCILIATION,Opening Cash and Cash Equivalents,1489.51,INR,INR Crores,,Opening cash - FY2020-21 assumption INR 7100 crore
+160,10,70,RECONCILIATION,Closing Cash and Cash Equivalents,1668.27,INR,INR Crores,,Closing cash linked to validated Balance Sheet
+10,1,64,INVESTING,Net Cash from Investing Activities,-633.04,INR,INR Crores,,Net cash from investing activities
+26,2,64,INVESTING,Net Cash from Investing Activities,-803.96,INR,INR Crores,,Net cash from investing activities
+42,3,64,INVESTING,Net Cash from Investing Activities,-708.99,INR,INR Crores,,Net cash from investing activities
+90,6,64,INVESTING,Net Cash from Investing Activities,-1008.47,INR,INR Crores,,Net cash from investing activities

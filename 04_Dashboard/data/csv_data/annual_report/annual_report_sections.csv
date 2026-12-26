@@ -1,0 +1,81 @@
+section_id,report_id,section_code,section_title,start_page,end_page,source_id
+1,1,CORPORATE_OVERVIEW,Corporate Overview,,,1
+2,1,DIRECTORS_REPORT,Directors Report and Management Discussion,,,1
+3,1,AUDITORS_REPORT,Independent Auditors Report,,,2
+4,1,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,3
+5,1,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,3
+6,1,CASH_FLOWS,Cash Flow Statement,,,3
+7,1,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,4
+8,1,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,4
+9,2,CORPORATE_OVERVIEW,Corporate Overview,,,5
+10,2,DIRECTORS_REPORT,Directors Report and Management Discussion,,,5
+11,2,AUDITORS_REPORT,Independent Auditors Report,,,6
+12,2,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,7
+13,2,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,7
+14,2,CASH_FLOWS,Cash Flow Statement,,,7
+15,2,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,8
+16,2,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,8
+17,3,CORPORATE_OVERVIEW,Corporate Overview,,,9
+18,3,DIRECTORS_REPORT,Directors Report and Management Discussion,,,9
+19,3,AUDITORS_REPORT,Independent Auditors Report,,,10
+20,3,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,11
+21,3,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,11
+22,3,CASH_FLOWS,Cash Flow Statement,,,11
+23,3,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,12
+24,3,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,12
+25,4,CORPORATE_OVERVIEW,Corporate Overview,,,13
+26,4,DIRECTORS_REPORT,Directors Report and Management Discussion,,,13
+27,4,AUDITORS_REPORT,Independent Auditors Report,,,14
+28,4,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,15
+29,4,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,15
+30,4,CASH_FLOWS,Cash Flow Statement,,,15
+31,4,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,16
+32,4,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,16
+33,5,CORPORATE_OVERVIEW,Corporate Overview,,,17
+34,5,DIRECTORS_REPORT,Directors Report and Management Discussion,,,17
+35,5,AUDITORS_REPORT,Independent Auditors Report,,,18
+36,5,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,19
+37,5,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,19
+38,5,CASH_FLOWS,Cash Flow Statement,,,19
+39,5,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,20
+40,5,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,20
+41,6,CORPORATE_OVERVIEW,Corporate Overview,,,21
+42,6,DIRECTORS_REPORT,Directors Report and Management Discussion,,,21
+43,6,AUDITORS_REPORT,Independent Auditors Report,,,22
+44,6,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,23
+45,6,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,23
+46,6,CASH_FLOWS,Cash Flow Statement,,,23
+47,6,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,24
+48,6,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,24
+49,7,CORPORATE_OVERVIEW,Corporate Overview,,,25
+50,7,DIRECTORS_REPORT,Directors Report and Management Discussion,,,25
+51,7,AUDITORS_REPORT,Independent Auditors Report,,,26
+52,7,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,27
+53,7,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,27
+54,7,CASH_FLOWS,Cash Flow Statement,,,27
+55,7,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,28
+56,7,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,28
+57,8,CORPORATE_OVERVIEW,Corporate Overview,,,29
+58,8,DIRECTORS_REPORT,Directors Report and Management Discussion,,,29
+59,8,AUDITORS_REPORT,Independent Auditors Report,,,30
+60,8,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,31
+61,8,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,31
+62,8,CASH_FLOWS,Cash Flow Statement,,,31
+63,8,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,32
+64,8,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,32
+65,9,CORPORATE_OVERVIEW,Corporate Overview,,,33
+66,9,DIRECTORS_REPORT,Directors Report and Management Discussion,,,33
+67,9,AUDITORS_REPORT,Independent Auditors Report,,,34
+68,9,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,35
+69,9,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,35
+70,9,CASH_FLOWS,Cash Flow Statement,,,35
+71,9,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,36
+72,9,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,36
+73,10,CORPORATE_OVERVIEW,Corporate Overview,,,37
+74,10,DIRECTORS_REPORT,Directors Report and Management Discussion,,,37
+75,10,AUDITORS_REPORT,Independent Auditors Report,,,38
+76,10,FINANCIAL_POSITION,Balance Sheet and Financial Position,,,39
+77,10,FINANCIAL_PERFORMANCE,Statement of Profit and Loss,,,39
+78,10,CASH_FLOWS,Cash Flow Statement,,,39
+79,10,NOTES_TO_ACCOUNTS,Notes to Accounts and Accounting Policies,,,40
+80,10,OTHER_DISCLOSURES,Other Financial and Regulatory Disclosures,,,40

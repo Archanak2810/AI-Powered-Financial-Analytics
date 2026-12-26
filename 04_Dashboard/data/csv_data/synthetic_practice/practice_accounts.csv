@@ -1,0 +1,28 @@
+practice_account_id,scenario_id,account_code,account_name,account_type
+1,2,5100,Operating Purchases,EXPENSE
+2,2,4100,Credit Sales Revenue,REVENUE
+3,2,2020,Import Trade Payables,LIABILITY
+4,2,2010,Domestic Trade Payables,LIABILITY
+5,2,1220,Finished Goods Inventory,ASSET
+6,2,1210,Raw Material Inventory,ASSET
+7,2,1120,Export Trade Receivables,ASSET
+8,2,1110,Domestic Trade Receivables,ASSET
+9,2,1010,Cash and Cash Equivalents,ASSET
+10,3,5000,Raw Material Consumption,EXPENSE
+11,3,4000,Revenue from Operations,REVENUE
+12,3,3000,Share Capital,EQUITY
+13,3,2000,Trade Payables,LIABILITY
+14,3,1220,Finished Goods Inventory,ASSET
+15,3,1210,Work-in-Progress Inventory,ASSET
+16,3,1200,Raw Material Inventory,ASSET
+17,3,1100,Trade Receivables,ASSET
+18,3,1000,Cash and Bank,ASSET
+19,4,5300,Asset Disposal Gain or Loss,EXPENSE
+20,4,5200,Depreciation Expense,EXPENSE
+21,4,4000,Revenue from Operations,REVENUE
+22,4,2100,Capital Expenditure Payables,LIABILITY
+23,4,1530,Capital Work in Progress,ASSET
+24,4,1520,Computer Equipment,ASSET
+25,4,1510,Factory Buildings,ASSET
+26,4,1500,Plant and Machinery,ASSET
+27,4,1000,Cash and Bank,ASSET

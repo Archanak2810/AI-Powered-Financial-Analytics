@@ -1,0 +1,3 @@
+esop_scheme_id,company_id,scheme_name,approval_date,exercise_price,vesting_period_months,scheme_status
+1,1,Apex Employee Stock Option Plan 2024,2024-08-20,180.0000,36,ACTIVE
+2,1,Apex Employee Stock Option Plan 2021,2021-09-15,125.0000,48,ACTIVE

@@ -1,0 +1,82 @@
+line_item_id,line_item_code,standard_label,statement_type,parent_line_item_id,reporting_class,normal_balance,is_total_line,is_key_metric,description
+1,IS_REVENUE_OPS,Revenue from Operations,INCOME_STATEMENT,,OPERATING_REVENUE,CREDIT,t,t,Revenue earned from ordinary manufacturing and sales activities.
+4,IS_OTHER_OPERATING_INCOME,Other Operating Income,INCOME_STATEMENT,,OPERATING_REVENUE,CREDIT,f,f,Income from ordinary operating activities other than core product sales.
+5,IS_OTHER_INCOME,Other Income,INCOME_STATEMENT,,NON_OPERATING_INCOME,CREDIT,f,f,Non-operating income such as interest and investment income.
+6,IS_TOTAL_INCOME,Total Income,INCOME_STATEMENT,,TOTAL_INCOME,CREDIT,t,t,Total income including operating revenue and other income.
+7,IS_COGS,Cost of Goods Sold,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,t,t,Direct cost associated with goods manufactured and sold.
+11,IS_EMPLOYEE_BENEFITS,Employee Benefits Expense,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,f,t,"Salaries, wages, retirement benefits and related employee expenses."
+12,IS_POWER_FUEL,Power and Fuel Expense,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,f,f,"Electricity, fuel and energy costs for manufacturing."
+13,IS_MANUFACTURING_EXP,Other Manufacturing Expenses,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,f,f,"Factory overheads, repairs, maintenance and production support costs."
+14,IS_DEPRECIATION_AMORT,Depreciation and Amortisation Expense,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,f,t,Depreciation of tangible assets and amortisation of intangible assets.
+15,IS_OTHER_OPERATING_EXP,Other Operating Expenses,INCOME_STATEMENT,,OPERATING_EXPENSE,DEBIT,f,f,Other expenses incurred in operating activities.
+16,IS_TOTAL_OPERATING_EXP,Total Operating Expenses,INCOME_STATEMENT,,TOTAL_EXPENSE,DEBIT,t,t,Aggregate operating expenses according to the reporting presentation.
+17,IS_GROSS_PROFIT,Gross Profit,INCOME_STATEMENT,,PROFIT_SUBTOTAL,CREDIT,t,t,Revenue from operations less cost of goods sold.
+18,IS_EBITDA,EBITDA,INCOME_STATEMENT,,PROFIT_SUBTOTAL,CREDIT,t,t,"Earnings before interest, tax, depreciation and amortisation."
+19,IS_EBIT,EBIT,INCOME_STATEMENT,,PROFIT_SUBTOTAL,CREDIT,t,t,Earnings before interest and tax.
+20,IS_FINANCE_COST,Finance Costs,INCOME_STATEMENT,,NON_OPERATING_EXPENSE,DEBIT,f,t,Interest and other borrowing-related finance costs.
+21,IS_EXCEPTIONAL_ITEMS,Exceptional Items,INCOME_STATEMENT,,EXCEPTIONAL_ITEM,NEUTRAL,f,t,Material items separately disclosed due to their nature or incidence.
+22,IS_PBT,Profit Before Tax,INCOME_STATEMENT,,PROFIT_SUBTOTAL,CREDIT,t,t,Profit before income tax expense.
+23,IS_TAX_EXPENSE,Tax Expense,INCOME_STATEMENT,,TAX_EXPENSE,DEBIT,f,f,Current and deferred income tax expense.
+24,IS_PAT,Profit After Tax,INCOME_STATEMENT,,PROFIT_SUBTOTAL,CREDIT,t,t,Profit after tax for the reporting period.
+25,IS_EPS,Earnings Per Share,INCOME_STATEMENT,,PER_SHARE_METRIC,NEUTRAL,f,t,Basic and/or diluted earnings per equity share.
+26,BS_TOTAL_ASSETS,Total Assets,BALANCE_SHEET,,TOTAL_ASSETS,DEBIT,t,t,Total current and non-current assets.
+40,BS_TOTAL_EQUITY_LIABILITIES,Total Equity and Liabilities,BALANCE_SHEET,,TOTAL_EQUITY_LIABILITIES,CREDIT,t,t,"Total equity and liabilities, equal to total assets."
+55,CF_CASH_OPERATING,Cash Flow from Operating Activities,CASH_FLOW,,OPERATING_CASH_FLOW,NEUTRAL,t,t,Net cash generated from or used in operating activities.
+62,CF_CAPEX,"Purchase of Property, Plant and Equipment",CASH_FLOW,,INVESTING_CASH_FLOW,DEBIT,f,t,"Cash expenditure on property, plant and equipment."
+63,CF_INVESTMENT_PURCHASES,Purchase of Investments,CASH_FLOW,,INVESTING_CASH_FLOW,DEBIT,f,f,Cash paid to acquire investments.
+64,CF_NET_INVESTING,Net Cash from Investing Activities,CASH_FLOW,,INVESTING_CASH_FLOW,NEUTRAL,t,t,Net cash generated from or used in investing activities.
+65,CF_BORROWINGS_NET,Net Proceeds from / Repayment of Borrowings,CASH_FLOW,,FINANCING_CASH_FLOW,NEUTRAL,f,t,Net cash proceeds from new borrowings less repayments.
+66,CF_DIVIDENDS_PAID,Dividends Paid,CASH_FLOW,,FINANCING_CASH_FLOW,DEBIT,f,f,Cash dividends distributed to shareholders.
+67,CF_NET_FINANCING,Net Cash from Financing Activities,CASH_FLOW,,FINANCING_CASH_FLOW,NEUTRAL,t,t,Net cash generated from or used in financing activities.
+68,CF_NET_CHANGE_CASH,Net Increase / Decrease in Cash and Cash Equivalents,CASH_FLOW,,CASH_MOVEMENT,NEUTRAL,t,t,Net movement in cash and cash equivalents during the period.
+69,CF_OPENING_CASH,Opening Cash and Cash Equivalents,CASH_FLOW,,CASH_BALANCE,NEUTRAL,f,f,Cash and cash equivalents at the beginning of the period.
+70,CF_CLOSING_CASH,Closing Cash and Cash Equivalents,CASH_FLOW,,CASH_BALANCE,NEUTRAL,t,t,Cash and cash equivalents at the end of the period.
+71,EQ_OPENING_BALANCE,Opening Total Equity,EQUITY,,EQUITY_MOVEMENT,CREDIT,f,f,Total equity at the beginning of the reporting period.
+72,EQ_SHARE_ISSUANCE,Issue of Share Capital,EQUITY,,EQUITY_MOVEMENT,CREDIT,f,f,Increase in equity from share issuance.
+73,EQ_PROFIT_FOR_YEAR,Profit for the Year,EQUITY,,EQUITY_MOVEMENT,CREDIT,f,t,Profit attributable to equity holders for the reporting period.
+74,EQ_DIVIDENDS,Dividend Distribution,EQUITY,,EQUITY_MOVEMENT,DEBIT,f,f,Dividends distributed or recognised during the period.
+75,EQ_CLOSING_BALANCE,Closing Total Equity,EQUITY,,EQUITY_MOVEMENT,CREDIT,t,t,Total equity at the end of the reporting period.
+76,DISC_CONTINGENT_LIABILITIES,Contingent Liabilities,DISCLOSURE,,CONTINGENT_LIABILITY,NEUTRAL,f,t,Potential obligations disclosed but not recognised as liabilities.
+77,DISC_CAPEX_COMMITMENTS,Capital Expenditure Commitments,DISCLOSURE,,CAPEX_COMMITMENT,NEUTRAL,f,f,Contracted capital expenditure not yet recognised as an asset or liability.
+78,DISC_RELATED_PARTY_TXN,Related Party Transactions,DISCLOSURE,,RELATED_PARTY_DISCLOSURE,NEUTRAL,f,t,Transactions with related parties requiring disclosure.
+79,DISC_ESOP_EXPENSE,Share-Based Payment Expense,DISCLOSURE,,ESOP_DISCLOSURE,NEUTRAL,f,f,Expense recognised for employee stock-based compensation.
+80,DISC_LEASE_EXPENSE,Lease Expense and Payments Disclosure,DISCLOSURE,,LEASE_DISCLOSURE,NEUTRAL,f,f,Lease-related expenses and payment disclosures.
+81,DISC_SEGMENT_REVENUE,Segment Revenue Disclosure,DISCLOSURE,,SEGMENT_DISCLOSURE,NEUTRAL,f,t,Revenue disclosed by reportable business segment.
+2,IS_DOMESTIC_SALES,Domestic Sales,INCOME_STATEMENT,1,OPERATING_REVENUE,CREDIT,f,f,Revenue from sales within India.
+3,IS_EXPORT_SALES,Export Sales,INCOME_STATEMENT,1,OPERATING_REVENUE,CREDIT,f,f,Revenue from export sales.
+8,IS_RAW_MATERIAL,Raw Material Consumed,INCOME_STATEMENT,7,OPERATING_EXPENSE,DEBIT,f,f,Cost of raw materials consumed in manufacturing.
+9,IS_PURCHASES_STOCK_TRADE,Purchases of Stock-in-Trade,INCOME_STATEMENT,7,OPERATING_EXPENSE,DEBIT,f,f,Cost of goods purchased for resale.
+10,IS_CHANGES_IN_INVENTORY,"Changes in Inventories of Finished Goods, WIP and Stock-in-Trade",INCOME_STATEMENT,7,OPERATING_EXPENSE,DEBIT,f,f,"Movement in finished goods, work-in-progress and traded inventory."
+27,BS_NON_CURRENT_ASSETS,Non-Current Assets,BALANCE_SHEET,26,ASSET,DEBIT,t,f,Assets not expected to be realised within the operating cycle or twelve months.
+28,BS_PPE,"Property, Plant and Equipment",BALANCE_SHEET,27,ASSET,DEBIT,f,t,Tangible fixed assets used in manufacturing and business operations.
+29,BS_CWIP,Capital Work in Progress,BALANCE_SHEET,27,ASSET,DEBIT,f,t,Capital projects under construction or installation.
+30,BS_INTANGIBLE_ASSETS,Intangible Assets,BALANCE_SHEET,27,ASSET,DEBIT,f,f,Identifiable non-monetary assets without physical substance.
+31,BS_LONG_TERM_INVESTMENTS,Long-Term Investments,BALANCE_SHEET,27,ASSET,DEBIT,f,f,Investments classified as non-current.
+32,BS_OTHER_NON_CURRENT_ASSETS,Other Non-Current Assets,BALANCE_SHEET,27,ASSET,DEBIT,f,f,Other assets classified as non-current.
+33,BS_CURRENT_ASSETS,Current Assets,BALANCE_SHEET,26,ASSET,DEBIT,t,f,"Assets expected to be realised, sold or consumed in the operating cycle or twelve months."
+34,BS_INVENTORY,Inventories,BALANCE_SHEET,33,OPERATING_CURRENT_ASSET,DEBIT,f,t,"Raw materials, work-in-progress, finished goods and stock-in-trade."
+35,BS_TRADE_RECEIVABLES,Trade Receivables,BALANCE_SHEET,33,OPERATING_CURRENT_ASSET,DEBIT,f,t,Amounts due from customers for goods and services supplied.
+36,BS_CASH_EQUIV,Cash and Cash Equivalents,BALANCE_SHEET,33,FINANCIAL_CURRENT_ASSET,DEBIT,f,t,"Cash on hand, bank balances and qualifying cash equivalents."
+37,BS_OTHER_BANK_BALANCES,Other Bank Balances,BALANCE_SHEET,33,FINANCIAL_CURRENT_ASSET,DEBIT,f,f,Bank balances other than cash and cash equivalents.
+38,BS_SHORT_TERM_LOANS_ADVANCES,Short-Term Loans and Advances,BALANCE_SHEET,33,FINANCIAL_CURRENT_ASSET,DEBIT,f,f,"Loans, advances and deposits expected to be recovered within twelve months."
+39,BS_OTHER_CURRENT_ASSETS,Other Current Assets,BALANCE_SHEET,33,OPERATING_CURRENT_ASSET,DEBIT,f,f,Other assets classified as current.
+41,BS_EQUITY,Total Equity,BALANCE_SHEET,40,EQUITY,CREDIT,t,t,Equity attributable to owners and any non-controlling interests where applicable.
+42,BS_SHARE_CAPITAL,Share Capital,BALANCE_SHEET,41,EQUITY,CREDIT,f,f,Issued and paid-up share capital.
+43,BS_RESERVES_SURPLUS,Reserves and Surplus,BALANCE_SHEET,41,EQUITY,CREDIT,f,t,Retained earnings and other reserves.
+44,BS_NON_CURRENT_LIABILITIES,Non-Current Liabilities,BALANCE_SHEET,40,LIABILITY,CREDIT,t,f,Obligations not expected to be settled within twelve months.
+45,BS_LONG_TERM_BORROWINGS,Long-Term Borrowings,BALANCE_SHEET,44,FINANCIAL_LIABILITY,CREDIT,f,t,Borrowings due beyond twelve months.
+46,BS_LEASE_LIABILITIES_LT,Long-Term Lease Liabilities,BALANCE_SHEET,44,FINANCIAL_LIABILITY,CREDIT,f,f,Lease liabilities due beyond twelve months.
+47,BS_LONG_TERM_PROVISIONS,Long-Term Provisions,BALANCE_SHEET,44,PROVISION,CREDIT,f,f,Provisions expected to be settled beyond twelve months.
+48,BS_OTHER_NON_CURRENT_LIABILITIES,Other Non-Current Liabilities,BALANCE_SHEET,44,LIABILITY,CREDIT,f,f,Other non-current obligations.
+49,BS_CURRENT_LIABILITIES,Current Liabilities,BALANCE_SHEET,40,LIABILITY,CREDIT,t,f,Obligations expected to be settled in the operating cycle or twelve months.
+50,BS_SHORT_TERM_BORROWINGS,Short-Term Borrowings,BALANCE_SHEET,49,FINANCIAL_LIABILITY,CREDIT,f,t,Borrowings due within twelve months.
+51,BS_TRADE_PAYABLES,Trade Payables,BALANCE_SHEET,49,OPERATING_CURRENT_LIABILITY,CREDIT,f,t,Amounts payable to suppliers for goods and services.
+52,BS_LEASE_LIABILITIES_ST,Short-Term Lease Liabilities,BALANCE_SHEET,49,FINANCIAL_LIABILITY,CREDIT,f,f,Lease liabilities due within twelve months.
+53,BS_CURRENT_PROVISIONS,Current Provisions,BALANCE_SHEET,49,PROVISION,CREDIT,f,f,Provisions expected to be settled within twelve months.
+54,BS_OTHER_CURRENT_LIABILITIES,Other Current Liabilities,BALANCE_SHEET,49,LIABILITY,CREDIT,f,f,Other current obligations.
+56,CF_PROFIT_BEFORE_TAX,Profit Before Tax - Cash Flow Reconciliation,CASH_FLOW,55,CASH_FLOW_ADJUSTMENT,NEUTRAL,f,f,Profit before tax used as the starting point for the indirect cash flow method.
+57,CF_DEPRECIATION,Depreciation and Amortisation - Cash Flow Adjustment,CASH_FLOW,55,NON_CASH_ADJUSTMENT,NEUTRAL,f,f,Non-cash depreciation and amortisation added back in operating cash flow.
+58,CF_FINANCE_COST_ADJ,Finance Costs - Cash Flow Adjustment,CASH_FLOW,55,NON_CASH_ADJUSTMENT,NEUTRAL,f,f,Finance costs adjusted in operating cash flow reconciliation.
+59,CF_WORKING_CAPITAL_CHANGES,Changes in Working Capital,CASH_FLOW,55,WORKING_CAPITAL_MOVEMENT,NEUTRAL,f,t,Cash impact of movements in operating current assets and liabilities.
+60,CF_TAX_PAID,Income Tax Paid,CASH_FLOW,55,TAX_CASH_FLOW,DEBIT,f,f,Income taxes paid during the reporting period.
+61,CF_NET_OPERATING,Net Cash from Operating Activities,CASH_FLOW,55,OPERATING_CASH_FLOW,NEUTRAL,t,t,Net operating cash flow after adjustments and taxes.

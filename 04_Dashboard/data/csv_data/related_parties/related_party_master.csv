@@ -1,0 +1,6 @@
+related_party_id,company_id,related_party_name,relationship_type,group_entity_flag,country_code,valid_from,valid_to
+1,1,Apex Precision Components Private Limited,SUBSIDIARY,t,IN,2021-04-01,
+2,1,Apex E-Mobility Systems GmbH,SUBSIDIARY,t,DE,2021-04-01,
+3,1,Arjun Mehta,KEY MANAGEMENT PERSONNEL - CHIEF EXECUTIVE OFFICER,f,IN,2021-04-01,
+4,1,Neha Kulkarni,KEY MANAGEMENT PERSONNEL - CHIEF FINANCIAL OFFICER,f,IN,2021-04-01,
+5,1,Rohan Desai,KEY MANAGEMENT PERSONNEL - CHIEF OPERATING OFFICER,f,IN,2021-04-01,
